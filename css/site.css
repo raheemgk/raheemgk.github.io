@@ -102,7 +102,7 @@ footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px;padding
 .career .reading{background:#f7f7f9}.career main{background:#f7f7f9;color:#15131b;color-scheme:light}
 .top{position:relative;isolation:isolate;background:var(--space);color:var(--text);overflow:clip;padding-bottom:clamp(44px,5vw,72px)}
 .top .sky::after{content:"";position:absolute;right:0;top:0;width:66vw;height:100%;background:var(--space);-webkit-mask:url(../images/edge.webp) 50%/cover no-repeat;mask:url(../images/edge.webp) 50%/cover no-repeat}
-.top nav{padding-top:20px}.top h1{margin-top:clamp(34px,6vw,84px);font-size:clamp(54px,7vw,112px)}.role{margin-top:18px;font-size:20px;max-width:36ch}
+.top nav{padding-top:20px}.top h1{margin-top:clamp(34px,6vw,84px);font-size:clamp(54px,7vw,112px)}.role{margin-top:18px;font-size:20px;max-width:26em;text-wrap:balance}
 .facts{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:20px;color:var(--soft);max-width:660px}
 .top .edge{position:absolute;right:0;top:0;width:66vw;height:100%;z-index:-2;view-transition-name:brass;-webkit-mask:linear-gradient(90deg,transparent 4%,#000 52%);mask:linear-gradient(90deg,transparent 4%,#000 52%)}
 .top .edge::after{content:"";position:absolute;inset:0;background:radial-gradient(60vw 70vw at var(--x,60%) 20%,transparent 20%,rgba(6,6,9,.72));transition:--x .3s}
